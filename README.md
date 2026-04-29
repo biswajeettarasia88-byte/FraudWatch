@@ -1,2 +1,7 @@
 # FraudWatch
 FraudWatch is an OSINT-based platform that detects phishing URLs using automated data collection, feature extraction, and risk scoring. It enriches data with infrastructure metadata and delivers real-time alerts via an interactive dashboard, enabling fast, accurate threat detection and response.
+FraudWatch is an OSINT-driven threat intelligence platform designed to detect and analyze phishing and scam URLs in real time. It collects data from multiple sources such as OpenPhish feeds, social media scraping, and manual datasets to ensure broad coverage of emerging threats. The system preprocesses and extracts key features including domain age, keyword patterns, and URL structure, then applies a custom risk scoring engine to classify threats into low, medium, or high risk.
+
+To enhance analysis, the platform enriches each URL with infrastructure intelligence by resolving IP addresses and retrieving metadata such as hosting provider, ASN, and geolocation using external APIs. All processed data is stored in a SQLite database, enabling persistence and efficient querying. An alert mechanism triggers notifications when high-risk thresholds are exceeded.
+
+Results are visualized through an interactive dashboard, allowing security teams to monitor threats, investigate suspicious activity, and make informed decisions quickly. FraudWatch provides a practical, scalable solution for proactive fraud detection and rapid incident response without requiring complex or expensive AI systems.
