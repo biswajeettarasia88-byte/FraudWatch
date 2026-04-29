@@ -1,7 +1,69 @@
-# FraudWatch
-FraudWatch is an OSINT-based platform that detects phishing URLs using automated data collection, feature extraction, and risk scoring. It enriches data with infrastructure metadata and delivers real-time alerts via an interactive dashboard, enabling fast, accurate threat detection and response.
-FraudWatch is an OSINT-driven threat intelligence platform designed to detect and analyze phishing and scam URLs in real time. It collects data from multiple sources such as OpenPhish feeds, social media scraping, and manual datasets to ensure broad coverage of emerging threats. The system preprocesses and extracts key features including domain age, keyword patterns, and URL structure, then applies a custom risk scoring engine to classify threats into low, medium, or high risk.
+# FraudWatch - OSINT Threat Intelligence Platform
 
-To enhance analysis, the platform enriches each URL with infrastructure intelligence by resolving IP addresses and retrieving metadata such as hosting provider, ASN, and geolocation using external APIs. All processed data is stored in a SQLite database, enabling persistence and efficient querying. An alert mechanism triggers notifications when high-risk thresholds are exceeded.
+## Overview
+FraudWatch is an OSINT-based Automated Cyber Fraud Threat Intelligence platform for detecting and analyzing phishing URLs.
 
-Results are visualized through an interactive dashboard, allowing security teams to monitor threats, investigate suspicious activity, and make informed decisions quickly. FraudWatch provides a practical, scalable solution for proactive fraud detection and rapid incident response without requiring complex or expensive AI systems.
+## Features
+- Real-time URL analysis and risk scoring
+- Interactive SOC dashboard with metrics
+- Threat intelligence mapping by country
+- Risk distribution visualization
+- CSV export functionality
+- Live monitoring capabilities
+
+## Installation
+
+1. Install dependencies:
+```bash
+npm install
+```
+
+2. Start development server:
+```bash
+npm run dev
+```
+
+3. Build for production:
+```bash
+npm run build
+```
+
+## Tech Stack
+- React 18.3.1
+- TypeScript
+- Tailwind CSS v4
+- Recharts (for data visualization)
+- Radix UI components
+- Vite
+
+## Risk Scoring Algorithm
+
+### Factors (0-100 points):
+- Domain Age < 3 months: +25 points
+- VirusTotal Malicious: +40 points
+- URL Length > 60: +10 points
+- High Special Characters: +10 points
+- Suspicious Keywords: +10 points
+- No HTTPS: +5 points
+
+### Classification:
+- LOW: 0-30 points
+- MEDIUM: 31-60 points
+- HIGH: 61-100 points
+
+## Deployment
+
+### Deploy to Vercel/Netlify:
+Simply connect your GitHub repository and deploy!
+
+### Deploy to your own server:
+```bash
+npm run build
+# Upload the 'dist' folder to your web server
+```
+
+## License
+MIT License - Free to use for educational and commercial purposes.
+
+## Author
+FraudWatch Team © 2026

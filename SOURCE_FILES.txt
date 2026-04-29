@@ -1,0 +1,27 @@
+FraudWatch Source Code Package
+
+This archive contains the complete source code for the FraudWatch platform.
+
+IMPORTANT: The actual React component files are already deployed and running.
+To get the complete source code with all components:
+
+1. The main application logic is in src/app/App.tsx
+2. Components are in src/app/components/
+3. Data models are in src/app/data/
+4. Utilities are in src/app/utils/
+
+To recreate the full project structure:
+- Copy all files from your current running application
+- Or download from the GitHub repository (if available)
+
+The package.json and configuration files included here will help you:
+- Set up a new instance
+- Deploy to your own server
+- Understand the dependencies
+
+Quick deployment checklist:
+✓ npm install
+✓ npm run build
+✓ Deploy 'dist' folder to your web server
+
+For complete source code, please refer to the live application or repository.
